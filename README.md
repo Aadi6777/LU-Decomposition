@@ -48,6 +48,7 @@ print(X)
 ```
 
 ## Output:
+<img width="1470" height="956" alt="Screenshot 2026-12-07 at 9 15 31 AM" src="https://github.com/user-attachments/assets/7d0a13ef-38b2-4529-ad90-b9680ca1289d" />
 <img width="917" height="388" alt="image" src="https://github.com/user-attachments/assets/75741ec6-5eff-4d55-af7d-6cb30646b242" />
 <img width="792" height="294" alt="image" src="https://github.com/user-attachments/assets/5481f753-9d32-4f87-bbe4-5e645996865f" />
 
