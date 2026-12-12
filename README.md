@@ -8,10 +8,16 @@ To write a program to find the LU Decomposition of a matrix.
 2. Anaconda – Python 3.7 Installation / Moodle-Code Runner
 
 ## Algorithm
-1.Start the program and import the required library (numpy). 
-2.Initialize the matrix for which the LU decomposition needs to be found. 
-3.Apply LU Decomposition 
-4.Display the results
+1. **Configure** the system environment variable (`OPENBLAS_NUM_THREADS = "1"`) to limit thread execution.
+2. **Import** the `numpy` library along with the `lu`, `lu_factor`, and `lu_solve` functions from `scipy.linalg`.
+3. **Read** the coefficient matrix `A` from the user and store it as a NumPy array.
+4. **Decompose** matrix `A` into permutation matrix `P`, lower triangular matrix `L`, and upper triangular matrix `U` using `lu(A)`.
+5. **Display** the `L` and `U` matrices.
+6. **Read** the constant vector `b` from the user as a NumPy array.
+7. **Factorize** matrix `A` to obtain the combined LU matrix and pivot indices (`piv`) using `lu_factor(A)`.
+8. **Solve** the system of equations `AX = b` for the unknown vector `X` using `lu_solve((lu, piv), b)`.
+9. **Display** the final solution matrix `X`.
+10. **End** the program.
 
 ## Program:
 (i) To find the L and U matrix
